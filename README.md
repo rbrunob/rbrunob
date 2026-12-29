@@ -18,15 +18,6 @@ I'm designing a platform that combines local AI agents, deterministic rules and 
 
 **Status:** Planning complete. The repository currently documents the project scope and proposed architecture; the first implementation milestone is planned.
 
-## Selected projects
-
-| Project | Focus |
-| --- | --- |
-| [**Orchest**](https://github.com/rbrunob/Orchest) | Visual AI workflows, system architecture and secure execution. |
-| [**Library Template**](https://github.com/rbrunob/template-library) | React library starter with TypeScript, Vite, Storybook and Jest. |
-| [**DevOps Project**](https://github.com/rbrunob/bruno-project-devops) | CI, automated testing and Terraform infrastructure as code. |
-| [**Personal Portfolio**](https://bruno-braga-ramos-portfolio.vercel.app/) | Professional projects, experience and contact information. |
-
 ## Technical skills
 
 | Area | Technologies |
