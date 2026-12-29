@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="390" viewBox="0 0 1280 390" role="img" aria-labelledby="title desc">
+  <title id="title">Bruno Braga Ramos — Frontend Engineer</title>
+  <desc id="desc">Dark charcoal and lilac portfolio banner. Web and mobile development, software architecture, and technical leadership.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#16151B"/>
+      <stop offset="1" stop-color="#1C1924"/>
+    </linearGradient>
+    <linearGradient id="orb" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#D8C9FA"/>
+      <stop offset="1" stop-color="#B69AEF"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="1278" height="388" rx="23" fill="url(#background)" stroke="#3B3548" stroke-width="2"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="76" y="71" fill="#F4F1F9" font-size="26" font-weight="500">Hi, I'm Bruno Braga Ramos.</text>
+    <text x="70" y="164" fill="#F4F1F9" font-size="81" font-weight="600" letter-spacing="-3.5">Frontend</text>
+    <text x="70" y="250" fill="#C5AFF2" font-size="81" font-weight="600" letter-spacing="-3.5">Engineer.</text>
+    <text x="76" y="304" fill="#AAA6B5" font-size="21">Web &amp; mobile · Software architecture · Technical leadership</text>
+    <g font-size="16" font-weight="600" fill="#D9CBF7">
+      <rect x="76" y="327" width="69" height="34" rx="8" fill="#262230" stroke="#4E455F"/>
+      <text x="110.5" y="350" text-anchor="middle">React</text>
+      <rect x="154" y="327" width="82" height="34" rx="8" fill="#262230" stroke="#4E455F"/>
+      <text x="195" y="350" text-anchor="middle">Next.js</text>
+      <rect x="245" y="327" width="105" height="34" rx="8" fill="#262230" stroke="#4E455F"/>
+      <text x="297.5" y="350" text-anchor="middle">TypeScript</text>
+      <rect x="359" y="327" width="120" height="34" rx="8" fill="#262230" stroke="#4E455F"/>
+      <text x="419" y="350" text-anchor="middle">React Native</text>
+      <rect x="488" y="327" width="84" height="34" rx="8" fill="#262230" stroke="#4E455F"/>
+      <text x="530" y="350" text-anchor="middle">Node.js</text>
+    </g>
+  </g>
+  <g transform="translate(1000 192)">
+    <ellipse cx="0" cy="0" rx="184" ry="119" fill="none" stroke="#706383" stroke-opacity=".65" stroke-width="1.1" transform="rotate(-29)"/>
+    <ellipse cx="0" cy="0" rx="147" ry="181" fill="none" stroke="#706383" stroke-opacity=".55" stroke-width="1.1" transform="rotate(-27)"/>
+    <circle cx="0" cy="0" r="143" fill="url(#orb)"/>
+    <!-- A simple monogram drawn as vector paths for consistent rendering. -->
+    <g fill="#1A1722" transform="rotate(-9)">
+      <path d="M-63 -93 H-35 V-18 C-20 -35 -1 -42 19 -42 C64 -42 92 -10 92 33 C92 76 64 109 21 109 C-2 109 -23 100 -35 83 V104 H-63 Z M-35 33 C-35 61 -14 82 13 82 C43 82 63 63 63 33 C63 3 43 -15 13 -15 C-14 -15 -35 5 -35 33 Z" transform="translate(-10 -8) scale(.86)"/>
+      <rect x="77" y="64" width="29" height="29" rx="1"/>
+    </g>
+    <circle cx="157" cy="-81" r="4" fill="#C5AFF2"/>
+    <circle cx="-147" cy="95" r="3" fill="#C5AFF2"/>
+  </g>
+</svg>
